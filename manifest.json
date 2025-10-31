@@ -1,0 +1,21 @@
+{
+  "name": "ALARMAGEDDON",
+  "short_name": "ALARMAGEDDON",
+  "description": "A fully offline luxury alarm and productivity app.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#1C1C1E",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

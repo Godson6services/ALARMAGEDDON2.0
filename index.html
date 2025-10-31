@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ALARMAGEDDON</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#1C1C1E" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://rsms.me/inter/inter.css');
+      html { font-family: 'Inter', sans-serif; }
+      @supports (font-variation-settings: normal) {
+        html { font-family: 'Inter var', sans-serif; }
+      }
+
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      
+      :root, [data-theme='Noir & Argenté'] {
+        --bg-primary: #000000;
+        --bg-secondary: #1C1C1E;
+        --bg-accent: #2C2C2E;
+        --text-primary: #FFFFFF;
+        --text-secondary: #C0C0C0;
+        --accent-glow: #FFFFFF;
+        --gradient-from: #000000;
+        --gradient-via: #1C1C1E;
+        --gradient-to: #3A3A3C;
+      }
+
+      [data-theme='Midnight Graphite'] {
+        --bg-primary: #121212;
+        --bg-secondary: #1E1E1E;
+        --bg-accent: #2A2A2A;
+        --text-primary: #E0E0E0;
+        --text-secondary: #A0A0A0;
+        --accent-glow: #B0B0B0;
+        --gradient-from: #121212;
+        --gradient-via: #1E1E1E;
+        --gradient-to: #2A2A2A;
+      }
+
+      [data-theme='Onyx Gradient'] {
+        --bg-primary: #0A0A0A;
+        --bg-secondary: #1A1A1A;
+        --bg-accent: #252525;
+        --text-primary: #F5F5F5;
+        --text-secondary: #BDBDBD;
+        --accent-glow: #F5F5F5;
+        --gradient-from: #0A0A0A;
+        --gradient-via: #141414;
+        --gradient-to: #252525;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "idb": "https://aistudiocdn.com/idb@^8.0.3"
+  }
+}
+</script>
+</head>
+  <body class="bg-[var(--bg-primary)]">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/service-worker.js')
+            .then(registration => {
+              console.log('ServiceWorker registration successful with scope: ', registration.scope);
+            })
+            .catch(error => {
+              console.log('ServiceWorker registration failed: ', error);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>
